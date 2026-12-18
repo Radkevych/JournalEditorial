@@ -1,0 +1,634 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.themes.journalEditorial.name"
+msgstr "Тема Journal Editorial («Редакційний журнал»)"
+
+msgid "plugins.themes.journalEditorial.description"
+msgstr "Дочірня тема до теми за замовчуванням у редакційному стилі: шапка-профіль журналу (обкладинка, назва, видавець, ключові факти й цифри в манері сторінок джерел Scopus і Web of Science), зміст випуску з фільтром за темою та готовими цитуваннями (APA 7, BibTeX, RIS), лінія редакційного процесу з позначкою поточного етапу, закличний блок для авторів; canonical-посилання та розмітка schema.org для пошукових систем."
+
+msgid "plugins.themes.journalEditorial.option.accent.label"
+msgstr "Акцентний колір"
+
+msgid "plugins.themes.journalEditorial.option.accent.description"
+msgstr "Колір номерів статей, підписів над заголовками та акцентних кнопок. Обирайте темний відтінок, щоб білий текст на ньому залишався читабельним."
+
+msgid "plugins.themes.journalEditorial.option.workflow.label"
+msgstr "Редакційний процес"
+
+msgid "plugins.themes.journalEditorial.option.workflow.option"
+msgstr "Показувати на головній сторінці смугу з етапами редакційного процесу та їх максимальною тривалістю."
+
+msgid "plugins.themes.journalEditorial.eyebrow"
+msgstr "Діамантовий відкритий доступ"
+
+msgid "plugins.themes.journalEditorial.hero.currentIssue"
+msgstr "Поточний випуск"
+
+msgid "plugins.themes.journalEditorial.hero.forAuthors"
+msgstr "Інструкції для авторів"
+
+msgid "plugins.themes.journalEditorial.header.submit"
+msgstr "Подати рукопис"
+
+msgid "plugins.themes.journalEditorial.header.language"
+msgstr "Мова"
+
+msgid "plugins.themes.journalEditorial.workflow.eyebrow"
+msgstr "Редакційний процес"
+
+msgid "plugins.themes.journalEditorial.workflow.title"
+msgstr "Від подання до публікації"
+
+msgid "plugins.themes.journalEditorial.workflow.lead"
+msgstr "Максимальна тривалість етапів за даними журналу."
+
+msgid "plugins.themes.journalEditorial.workflow.screening"
+msgstr "Попередня оцінка"
+
+msgid "plugins.themes.journalEditorial.workflow.screening.term"
+msgstr "до 10 робочих днів"
+
+msgid "plugins.themes.journalEditorial.workflow.review"
+msgstr "Рецензування"
+
+msgid "plugins.themes.journalEditorial.workflow.review.term"
+msgstr "до 90 календарних днів"
+
+msgid "plugins.themes.journalEditorial.workflow.revision"
+msgstr "Доопрацювання"
+
+msgid "plugins.themes.journalEditorial.workflow.revision.term"
+msgstr "до 30 календарних днів"
+
+msgid "plugins.themes.journalEditorial.workflow.copyediting"
+msgstr "Редагування"
+
+msgid "plugins.themes.journalEditorial.workflow.copyediting.term"
+msgstr "до 14 робочих днів"
+
+msgid "plugins.themes.journalEditorial.workflow.proofreading"
+msgstr "Верстка"
+
+msgid "plugins.themes.journalEditorial.workflow.proofreading.term"
+msgstr "до 14 робочих днів"
+
+msgid "plugins.themes.journalEditorial.workflow.note"
+msgstr "Ширина сегментів пропорційна кількості днів; робочі та календарні дні вказано так, як їх визначає журнал."
+
+msgid "plugins.themes.journalEditorial.list.title"
+msgstr "У цьому випуску"
+
+msgid "plugins.themes.journalEditorial.list.views"
+msgstr "переглядів"
+
+msgid "plugins.themes.journalEditorial.list.viewPdf"
+msgstr "Переглянути PDF"
+
+msgid "plugins.themes.journalEditorial.footer.issn"
+msgstr "ISSN {$issn}"
+
+msgid "plugins.themes.journalEditorial.usage.title"
+msgstr "Використання"
+
+msgid "plugins.themes.journalEditorial.usage.views"
+msgstr "Переглядів цієї сторінки"
+
+msgid "plugins.themes.journalEditorial.usage.pdf"
+msgstr "Переглядів PDF"
+
+msgid "plugins.themes.journalEditorial.usage.html"
+msgstr "Переглядів HTML"
+
+msgid "plugins.themes.journalEditorial.option.workflowCurrent.label"
+msgstr "Позначка поточного етапу"
+
+msgid "plugins.themes.journalEditorial.option.workflowCurrent.option"
+msgstr "Позначати на лінії етапів, де перебуває рукопис: автору, що увійшов, — його власна стаття, іншим відвідувачам — остання рукопис журналу (лише етап, без назви й автора)."
+
+msgid "plugins.themes.journalEditorial.workflow.current"
+msgstr "Остання рукопис журналу"
+
+msgid "plugins.themes.journalEditorial.mostRead.eyebrow"
+msgstr "Два останні випуски"
+
+msgid "plugins.themes.journalEditorial.mostRead.title"
+msgstr "Найчитаніші статті"
+
+msgid "plugins.themes.journalEditorial.article.pages"
+msgstr "Сторінки"
+
+msgid "plugins.themes.journalEditorial.article.details"
+msgstr "Відомості про статтю"
+
+msgid "plugins.themes.journalEditorial.article.journal"
+msgstr "Журнал"
+
+msgid "plugins.themes.journalEditorial.workflow.currentMine"
+msgstr "Ваша стаття"
+
+msgid "plugins.themes.journalEditorial.workflow.progress"
+msgstr "День {$day} з {$total} · {$percent} %"
+
+msgid "plugins.themes.journalEditorial.workflow.progressOver"
+msgstr "День {$day} · понад строк ({$total} дн.)"
+
+msgid "plugins.themes.journalEditorial.workflow.progressHint"
+msgstr "Типовий строк етапу: {$total} днів"
+
+msgid "plugins.themes.journalEditorial.header.languageIcon"
+msgstr "Мова"
+
+msgid "plugins.themes.journalEditorial.footer.developedBy"
+msgstr "Розроблено"
+
+msgid "plugins.themes.journalEditorial.workflow.currentOther"
+msgstr "Остання рукопис журналу (не ваша)"
+
+msgid "plugins.themes.journalEditorial.workflow.hintGuest"
+msgstr "Увійдіть як автор, щоб побачити, на якому етапі ваша стаття."
+
+msgid "plugins.themes.journalEditorial.workflow.hintNone"
+msgstr "У вас немає статей у роботі."
+
+msgid "plugins.themes.journalEditorial.option.markerMode.label"
+msgstr "Кому показувати позначку етапу"
+
+msgid "plugins.themes.journalEditorial.option.markerMode.description"
+msgstr "Діє, коли ввімкнено позначку поточного етапу. Автор, що увійшов, завжди бачить свою статтю."
+
+msgid "plugins.themes.journalEditorial.option.markerMode.ownOrLatest"
+msgstr "Автору — його статтю, решті — останню рукопис журналу"
+
+msgid "plugins.themes.journalEditorial.option.markerMode.ownOnly"
+msgstr "Лише авторам, що увійшли, — їхню статтю"
+
+msgid "plugins.themes.journalEditorial.option.mostRead.label"
+msgstr "Найчитаніші статті"
+
+msgid "plugins.themes.journalEditorial.option.mostRead.option"
+msgstr "Показувати на головній три найчитаніші статті двох останніх випусків."
+
+msgid "plugins.themes.journalEditorial.option.issueArticles.label"
+msgstr "Список статей випуску"
+
+msgid "plugins.themes.journalEditorial.option.issueArticles.option"
+msgstr "Показувати на головній повний список статей останнього випуску."
+
+msgid "plugins.themes.journalEditorial.option.announcement.label"
+msgstr "Смуга оголошення"
+
+msgid "plugins.themes.journalEditorial.option.announcement.option"
+msgstr "Показувати на головній останнє оголошення смугою «Прийом статей»."
+
+msgid "plugins.themes.journalEditorial.option.textSize.label"
+msgstr "Розмір тексту"
+
+msgid "plugins.themes.journalEditorial.option.textSize.option"
+msgstr "Показувати у верхній смузі кнопки зміни розміру тексту."
+
+msgid "plugins.themes.journalEditorial.option.themeSwitch.label"
+msgstr "День і ніч"
+
+msgid "plugins.themes.journalEditorial.option.themeSwitch.option"
+msgstr "Показувати у верхній смузі кнопки перемикання світлої та темної теми."
+
+msgid "plugins.themes.journalEditorial.option.themeMode.label"
+msgstr "Режим теми за замовчуванням"
+
+msgid "plugins.themes.journalEditorial.option.themeMode.description"
+msgstr "Застосовується, поки відвідувач сам не обрав режим. Вибір відвідувача зберігається в його браузері."
+
+msgid "plugins.themes.journalEditorial.option.themeMode.auto"
+msgstr "Автоматично: вночі темна, вдень світла"
+
+msgid "plugins.themes.journalEditorial.option.themeMode.day"
+msgstr "Завжди світла"
+
+msgid "plugins.themes.journalEditorial.option.themeMode.night"
+msgstr "Завжди темна"
+
+msgid "plugins.themes.journalEditorial.option.nightFrom.label"
+msgstr "Ніч починається о (година, 0–23)"
+
+msgid "plugins.themes.journalEditorial.option.nightFrom.description"
+msgstr "Для автоматичного режиму. Година за часом на пристрої відвідувача."
+
+msgid "plugins.themes.journalEditorial.option.nightTo.label"
+msgstr "Ніч закінчується о (година, 0–23)"
+
+msgid "plugins.themes.journalEditorial.option.nightTo.description"
+msgstr "Для автоматичного режиму. Година за часом на пристрої відвідувача."
+
+msgid "plugins.themes.journalEditorial.prefs.label"
+msgstr "Параметри відображення"
+
+msgid "plugins.themes.journalEditorial.prefs.textSize"
+msgstr "Розмір тексту"
+
+msgid "plugins.themes.journalEditorial.prefs.smaller"
+msgstr "Зменшити текст"
+
+msgid "plugins.themes.journalEditorial.prefs.reset"
+msgstr "Звичайний розмір тексту"
+
+msgid "plugins.themes.journalEditorial.prefs.larger"
+msgstr "Збільшити текст"
+
+msgid "plugins.themes.journalEditorial.prefs.theme"
+msgstr "Колір сторінки"
+
+msgid "plugins.themes.journalEditorial.prefs.auto"
+msgstr "Автоматично за часом доби"
+
+msgid "plugins.themes.journalEditorial.prefs.day"
+msgstr "Світла тема (день)"
+
+msgid "plugins.themes.journalEditorial.prefs.night"
+msgstr "Темна тема (ніч)"
+
+msgid "plugins.themes.journalEditorial.option.stageDays.label"
+msgstr "Етап «{$stage}»: кількість днів"
+
+msgid "plugins.themes.journalEditorial.option.stageDays.description"
+msgstr "Максимальна тривалість етапу (ціле число від 1 до 999). Від неї залежать ширина сегмента на лінії етапів і відсоток просування позначки."
+
+msgid "plugins.themes.journalEditorial.option.stageType.label"
+msgstr "Етап «{$stage}»: які дні рахувати"
+
+msgid "plugins.themes.journalEditorial.option.stageType.working"
+msgstr "Робочі дні (пн–пт)"
+
+msgid "plugins.themes.journalEditorial.option.stageType.calendar"
+msgstr "Календарні дні"
+
+msgid "plugins.themes.journalEditorial.workflow.term.working.one"
+msgstr "до {$days} робочого дня"
+
+msgid "plugins.themes.journalEditorial.workflow.term.working.many"
+msgstr "до {$days} робочих днів"
+
+msgid "plugins.themes.journalEditorial.workflow.term.calendar.one"
+msgstr "до {$days} календарного дня"
+
+msgid "plugins.themes.journalEditorial.workflow.term.calendar.many"
+msgstr "до {$days} календарних днів"
+
+msgid "plugins.themes.journalEditorial.option.stageCounts.label"
+msgstr "Блок «Рукописи в роботі зараз»"
+
+msgid "plugins.themes.journalEditorial.option.stageCounts.option"
+msgstr "Показувати на головній під лінією етапів, скільки рукописів зараз на кожному етапі (подання, огляд, редагування, публікація), разом із підписом про оновлення даних. Решта блоку етапів від цього не залежить."
+
+msgid "plugins.themes.journalEditorial.counts.title"
+msgstr "Рукописи в роботі зараз"
+
+msgid "plugins.themes.journalEditorial.counts.submission"
+msgstr "Подання"
+
+msgid "plugins.themes.journalEditorial.counts.review"
+msgstr "Огляд"
+
+msgid "plugins.themes.journalEditorial.counts.copyediting"
+msgstr "Редагування"
+
+msgid "plugins.themes.journalEditorial.counts.production"
+msgstr "Публікація"
+
+msgid "plugins.themes.journalEditorial.counts.note"
+msgstr "Дані редакційної системи журналу, оновлюються кожні 10 хвилин. Чернетки, відхилені та вже опубліковані статті не враховано."
+
+msgid "plugins.themes.journalEditorial.option.mostReadAwards.label"
+msgstr "Нагороди найчитаніших статей"
+
+msgid "plugins.themes.journalEditorial.option.mostReadAwards.option"
+msgstr "Позначати перші три місця золотом, сріблом і бронзою."
+
+msgid "plugins.themes.journalEditorial.mostRead.place1"
+msgstr "Золото"
+
+msgid "plugins.themes.journalEditorial.mostRead.place2"
+msgstr "Срібло"
+
+msgid "plugins.themes.journalEditorial.mostRead.place3"
+msgstr "Бронза"
+
+msgid "plugins.themes.journalEditorial.mostRead.placeSr"
+msgstr "{$place} місце за переглядами"
+
+msgid "plugins.themes.journalEditorial.option.menuDelay.label"
+msgstr "Затримка закриття меню користувача"
+
+msgid "plugins.themes.journalEditorial.option.menuDelay.description"
+msgstr "Скільки часу меню «Увійти» (кабінет, профіль, вихід) лишається відкритим після того, як курсор його залишив."
+
+msgid "plugins.themes.journalEditorial.option.menuDelay.seconds"
+msgstr "{$seconds} с"
+
+msgid "plugins.themes.journalEditorial.option.heroIssueLabel.label"
+msgstr "Посилання «Поточний випуск»: текст"
+
+msgid "plugins.themes.journalEditorial.option.heroIssueLabel.description"
+msgstr "Текст посилання на кнопці головної сторінки та у футері (стандартно «Поточний випуск»). Задається окремо для кожної мови; порожнє поле – стандартний текст."
+
+msgid "plugins.themes.journalEditorial.option.heroIssueUrl.label"
+msgstr "Посилання «Поточний випуск»: адреса"
+
+msgid "plugins.themes.journalEditorial.option.heroIssueUrl.description"
+msgstr "Повна адреса (https://…) або шлях від кореня сайту (/1/uk/issue/current). Діє на головній і у футері. Задається окремо для кожної мови; порожнє поле – сторінка поточного випуску."
+
+msgid "plugins.themes.journalEditorial.option.heroAuthorsLabel.label"
+msgstr "Посилання «Інструкції для авторів»: текст"
+
+msgid "plugins.themes.journalEditorial.option.heroAuthorsLabel.description"
+msgstr "Текст посилання на кнопці головної сторінки, у смузі оголошення та у футері (стандартно «Інструкції для авторів»). Порожнє поле – стандартний текст."
+
+msgid "plugins.themes.journalEditorial.option.heroAuthorsUrl.label"
+msgstr "Посилання «Інструкції для авторів»: адреса"
+
+msgid "plugins.themes.journalEditorial.option.heroAuthorsUrl.description"
+msgstr "Повна адреса (https://…) або шлях від кореня сайту (/1/uk/about/submissions). Діє на головній, у смузі оголошення та у футері. Задається окремо для кожної мови; порожнє поле – сторінка «Подання матеріалів»."
+
+msgid "plugins.themes.journalEditorial.option.blockOrder.label"
+msgstr "Порядок блоків на головній сторінці"
+
+msgid "plugins.themes.journalEditorial.option.blockOrder.description"
+msgstr "Перший блок (шапка-профіль журналу) завжди зверху. Цей параметр визначає порядок блоків під ним: оберіть готовий порядок або власний."
+
+msgid "plugins.themes.journalEditorial.option.blockOrder.default"
+msgstr "Статті випуску, редакційний процес, найчитаніші, оголошення (стандартно)"
+
+msgid "plugins.themes.journalEditorial.option.announcementText.label"
+msgstr "Текст оголошення у смузі на головній"
+
+msgid "plugins.themes.journalEditorial.option.announcementText.description"
+msgstr "Скільки тексту оголошення виводити у смузі. Саме оголошення в розділі «Оголошення» не змінюється."
+
+msgid "plugins.themes.journalEditorial.option.announcementText.full"
+msgstr "Увесь короткий опис (як написано в оголошенні)"
+
+msgid "plugins.themes.journalEditorial.option.announcementText.short"
+msgstr "Лише початок (близько 200 символів)"
+
+msgid "plugins.themes.journalEditorial.option.announcementText.none"
+msgstr "Без тексту – лише заголовок і кнопки"
+
+msgid "plugins.themes.journalEditorial.option.additionalContent.label"
+msgstr "Додатковий вміст на головній сторінці"
+
+msgid "plugins.themes.journalEditorial.option.additionalContent.description"
+msgstr "Текст із поля «Додатковий вміст» (Налаштування → Вебсайт → Налаштування) виводиться внизу головної сторінки. Тут можна сховати його від відвідувачів або не виводити зовсім. Сам текст у налаштуваннях не змінюється."
+
+msgid "plugins.themes.journalEditorial.option.additionalContent.show"
+msgstr "Показувати відвідувачам (стандартно)"
+
+msgid "plugins.themes.journalEditorial.option.additionalContent.hidden"
+msgstr "Не показувати на екрані, але лишити в коді сторінки"
+
+msgid "plugins.themes.journalEditorial.option.additionalContent.off"
+msgstr "Не виводити взагалі"
+
+msgid "plugins.themes.journalEditorial.option.blockOrder.custom"
+msgstr "Власний порядок: блоки вибираю нижче, по позиціях 1–7"
+
+msgid "plugins.themes.journalEditorial.option.slot.label"
+msgstr "Власний порядок, позиція {$number}"
+
+msgid "plugins.themes.journalEditorial.option.slot.description"
+msgstr "Який блок буде на цій позиції під заголовком журналу. Діє, лише якщо вище вибрано «Власний порядок». Блок, не вибраний ні на одній позиції, не виводиться, а один і той самий блок двічі не виводиться."
+
+msgid "plugins.themes.journalEditorial.option.slot.none"
+msgstr "— нічого (позиція порожня) —"
+
+msgid "plugins.themes.journalEditorial.option.slotBlock.workflow"
+msgstr "Редакційний процес («Від подання до публікації»)"
+
+msgid "plugins.themes.journalEditorial.option.slotBlock.description"
+msgstr "Опис журналу (якщо він увімкнений у параметрах теми)"
+
+msgid "plugins.themes.journalEditorial.option.slotBlock.mostread"
+msgstr "Найчитаніші статті"
+
+msgid "plugins.themes.journalEditorial.option.slotBlock.announcement"
+msgstr "Смуга оголошення"
+
+msgid "plugins.themes.journalEditorial.option.slotBlock.issue"
+msgstr "Статті останнього випуску"
+
+msgid "plugins.themes.journalEditorial.option.slotBlock.additional"
+msgstr "Додатковий вміст"
+
+msgid "plugins.themes.journalEditorial.option.brand.label"
+msgstr "Основний колір"
+
+msgid "plugins.themes.journalEditorial.option.brand.description"
+msgstr "Колір верхньої смуги, обкладинки випуску, кнопок і підвалу. Обирайте темний відтінок: на ньому розміщено білий текст."
+
+msgid "plugins.themes.journalEditorial.option.topbarText.label"
+msgstr "Текст у верхній смузі"
+
+msgid "plugins.themes.journalEditorial.option.topbarText.description"
+msgstr "Рядок ліворуч на темній смузі над назвою журналу. Порожнє поле дає стандартний рядок про діамантовий відкритий доступ."
+
+msgid "plugins.themes.journalEditorial.topbar.default"
+msgstr "Діамантовий відкритий доступ: без плати для авторів і читачів"
+
+msgid "plugins.themes.journalEditorial.option.topicFilter.label"
+msgstr "Фільтр за темою"
+
+msgid "plugins.themes.journalEditorial.option.topicFilter.option"
+msgstr "Показувати над списком статей випуску кнопки-фільтри за рубриками (розділами) журналу."
+
+msgid "plugins.themes.journalEditorial.option.cite.label"
+msgstr "Цитування у списку статей"
+
+msgid "plugins.themes.journalEditorial.option.cite.option"
+msgstr "Показувати біля кожної статті кнопку «Цитувати» з готовими записами APA 7, BibTeX і RIS."
+
+msgid "plugins.themes.journalEditorial.option.summary.label"
+msgstr "Коротка анотація у списку"
+
+msgid "plugins.themes.journalEditorial.option.summary.option"
+msgstr "Показувати під кожною статтею перші 40 слів анотації."
+
+msgid "plugins.themes.journalEditorial.option.articleViews.label"
+msgstr "Перегляди у списку статей"
+
+msgid "plugins.themes.journalEditorial.option.articleViews.option"
+msgstr "Показувати біля кожної статті кількість переглядів."
+
+msgid "plugins.themes.journalEditorial.option.blockOrder.workflowFirst"
+msgstr "Редакційний процес, статті випуску, найчитаніші, оголошення"
+
+msgid "plugins.themes.journalEditorial.hero.published"
+msgstr "Опубліковано"
+
+msgid "plugins.themes.journalEditorial.hero.pages"
+msgstr "Сторінки"
+
+msgid "plugins.themes.journalEditorial.hero.read"
+msgstr "Читати онлайн"
+
+msgid "plugins.themes.journalEditorial.hero.pdf"
+msgstr "Завантажити PDF"
+
+msgid "plugins.themes.journalEditorial.hero.openArticle"
+msgstr "Відкрити статтю"
+
+msgid "plugins.themes.journalEditorial.cover.alt"
+msgstr "Обкладинка випуску"
+
+msgid "plugins.themes.journalEditorial.cover.issueLine"
+msgstr "Том {$volume} · № {$number} · {$year}"
+
+msgid "plugins.themes.journalEditorial.list.count"
+msgstr "Статей: {$count}"
+
+msgid "plugins.themes.journalEditorial.list.filter"
+msgstr "Фільтр за темою:"
+
+msgid "plugins.themes.journalEditorial.list.filterAll"
+msgstr "Усі"
+
+msgid "plugins.themes.journalEditorial.list.article"
+msgstr "Стаття"
+
+msgid "plugins.themes.journalEditorial.list.html"
+msgstr "HTML"
+
+msgid "plugins.themes.journalEditorial.list.pdf"
+msgstr "PDF"
+
+msgid "plugins.themes.journalEditorial.list.cite"
+msgstr "Цитувати"
+
+msgid "plugins.themes.journalEditorial.list.summary"
+msgstr "Коротка анотація"
+
+msgid "plugins.themes.journalEditorial.cite.formats"
+msgstr "Формат цитування"
+
+msgid "plugins.themes.journalEditorial.cite.copy"
+msgstr "Копіювати цитату"
+
+msgid "plugins.themes.journalEditorial.cite.copied"
+msgstr "Скопійовано"
+
+msgid "plugins.themes.journalEditorial.cite.apa"
+msgstr "APA 7"
+
+msgid "plugins.themes.journalEditorial.cite.bibtex"
+msgstr "BibTeX"
+
+msgid "plugins.themes.journalEditorial.cite.ris"
+msgstr "RIS"
+
+msgid "plugins.themes.journalEditorial.cta.eyebrow"
+msgstr "Прийом статей"
+
+msgid "plugins.themes.journalEditorial.option.textIssueTitle.label"
+msgstr "Заголовок змісту випуску"
+
+msgid "plugins.themes.journalEditorial.option.textWorkflowEyebrow.label"
+msgstr "Редакційний процес: надзаголовок"
+
+msgid "plugins.themes.journalEditorial.option.textWorkflowTitle.label"
+msgstr "Редакційний процес: заголовок"
+
+msgid "plugins.themes.journalEditorial.option.textWorkflowLead.label"
+msgstr "Редакційний процес: вступний рядок"
+
+msgid "plugins.themes.journalEditorial.option.textWorkflowNote.label"
+msgstr "Редакційний процес: примітка під лінією"
+
+msgid "plugins.themes.journalEditorial.option.textCountsTitle.label"
+msgstr "Заголовок кількості рукописів"
+
+msgid "plugins.themes.journalEditorial.option.textMostReadTitle.label"
+msgstr "Заголовок найчитаніших статей"
+
+msgid "plugins.themes.journalEditorial.option.textCtaEyebrow.label"
+msgstr "Прийом статей: надзаголовок"
+
+msgid "plugins.themes.journalEditorial.option.textSubmitLabel.label"
+msgstr "Напис на кнопці подання рукопису"
+
+msgid "plugins.themes.journalEditorial.option.text.description"
+msgstr "Необов’язково. Порожнє поле залишає стандартний текст теми; поле можна заповнити для кожної мови окремо."
+
+msgid "plugins.themes.journalEditorial.hero.journal"
+msgstr "Науковий журнал"
+
+msgid "plugins.themes.journalEditorial.option.showFacts.label"
+msgstr "Рядок фактів про журнал"
+
+msgid "plugins.themes.journalEditorial.option.showFacts.description"
+msgstr "Смуга під шапкою з кількістю випусків і статей, ISSN, видавцем, мовами та доступом, а також полями, які ви заповните нижче."
+
+msgid "plugins.themes.journalEditorial.option.showFacts.option"
+msgstr "Показувати рядок фактів"
+
+msgid "plugins.themes.journalEditorial.option.fact.description"
+msgstr "Необов’язково. Порожнє поле не виводиться; поле можна заповнити для кожної мови окремо."
+
+msgid "plugins.themes.journalEditorial.option.factSubjects.label"
+msgstr "Факт: галузь знань і спеціальності"
+
+msgid "plugins.themes.journalEditorial.option.factFrequency.label"
+msgstr "Факт: періодичність виходу"
+
+msgid "plugins.themes.journalEditorial.option.factPeerReview.label"
+msgstr "Факт: вид рецензування"
+
+msgid "plugins.themes.journalEditorial.option.factIndexed.label"
+msgstr "Факт: індексація в базах даних"
+
+msgid "plugins.themes.journalEditorial.facts.title"
+msgstr "Основні відомості про журнал"
+
+msgid "plugins.themes.journalEditorial.facts.issues"
+msgstr "Випусків"
+
+msgid "plugins.themes.journalEditorial.facts.articles"
+msgstr "Статей"
+
+msgid "plugins.themes.journalEditorial.facts.issnOnline"
+msgstr "ISSN (онлайн)"
+
+msgid "plugins.themes.journalEditorial.facts.issnPrint"
+msgstr "ISSN (друк)"
+
+msgid "plugins.themes.journalEditorial.facts.publisher"
+msgstr "Видавець"
+
+msgid "plugins.themes.journalEditorial.facts.subjects"
+msgstr "Галузь знань"
+
+msgid "plugins.themes.journalEditorial.facts.frequency"
+msgstr "Періодичність"
+
+msgid "plugins.themes.journalEditorial.facts.peerReview"
+msgstr "Рецензування"
+
+msgid "plugins.themes.journalEditorial.facts.indexed"
+msgstr "Індексація"
+
+msgid "plugins.themes.journalEditorial.facts.languages"
+msgstr "Мови публікацій"
+
+msgid "plugins.themes.journalEditorial.facts.access"
+msgstr "Доступ"
+
+msgid "plugins.themes.journalEditorial.facts.accessOpen"
+msgstr "Відкритий доступ"
+
+msgid "plugins.themes.journalEditorial.facts.lang.uk"
+msgstr "українська"
+
+msgid "plugins.themes.journalEditorial.facts.lang.en"
+msgstr "англійська"
